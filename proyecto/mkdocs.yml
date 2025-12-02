@@ -1,0 +1,12 @@
+site_name: Wiki League of Legends
+
+nav:
+  - Home: index.md
+  - About: about.md
+
+theme:
+  name: material
+  language: es
+  palette:
+    primary: blue
+    accent: amber
